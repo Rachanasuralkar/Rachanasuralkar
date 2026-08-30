@@ -100,7 +100,7 @@ A JavaFX-based plant disease detection application designed to help identify pla
 **Tech:** Java • JavaFX • Machine Learning
 
 <p align="center">
-  <a href="https://github.com/Rachanasuralkar/PlantCare">
+  <a href="https://github.com/Rachanasuralkar/Plant_Disease_Detector">
     <img src="https://img.shields.io/badge/View%20Project-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="PlantCare">
   </a>
 </p>
